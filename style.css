@@ -1,0 +1,75 @@
+#p-color{color: pink;}
+.ListStyle{
+    text-decoration: dashed;
+}
+#imaged{   
+display: flex;
+width: 80px;
+justify-content: flex-start;
+}
+button{
+    background: none;
+    border:none;
+    cursor: pointer;
+    padding: 12px;  
+    transition: background 0.3s ease;
+}
+button:hover {
+  background-color:orangered; 
+  border-radius: 20px;        
+}
+header{
+    padding:10px;
+    display: flex;
+    gap: 50px;
+    justify-content: space-evenly;
+    border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+}
+nav{
+    width: 100px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 5px;
+
+}
+.div{
+    border-color: orangered;
+    border-width: 2px;
+    border-style: solid;
+    padding:20px;
+    margin: 5px;
+    border-radius: 10px;
+}
+/* you can instead use border: 1px solid  orangered*/
+table,td{
+border-collapse: collapse;/*removes the lines that separte cells*/
+    border: 1px solid black
+}
+td{
+    text-align:center;
+    padding: 8px;
+}
+th{color:white;
+background-color: orangered;}
+section{
+    width: 100px;
+    display: flex;/*this activates div/container items as flex and by default items are displayed in a row(left to right) inless chnaged*/
+    justify-content: space-evenly;
+    height: 140px;
+    gap:20px;
+}
+section div {
+    flex: 1; /* makes each div have equal space */
+    text-align: center; 
+}
+section img {
+    height: 100px;
+    width: auto;
+    display: block; /*this means the image takes up the space of the container anything after that move to the next line*/
+    margin: 10px;
+    border-radius: 10px; 
+}
+footer{
+    text-align: center ;
+}
